@@ -1,0 +1,11 @@
+name: AntiCheatX
+main: Amk\AntiCheatX
+version: 0.1
+api: 5.0.0
+author: AmkDev2223
+
+permissions:
+  alerts.permission:
+    default: op
+  warning.command.permission:
+    default: op
